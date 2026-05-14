@@ -1,0 +1,13 @@
+torch==2.3.1
+torchvision==0.18.1
+torchaudio==2.3.1
+torchcrepe
+demucs
+librosa==0.10.1
+soundfile
+sounddevice
+gradio==4.44.0
+numpy
+scipy
+scikit-learn
+matplotlib
